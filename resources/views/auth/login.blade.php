@@ -109,7 +109,7 @@ function googleTranslateElementInit() {
 <form class="form-signin1 full_side text-white " action="{{ route('login') }}" method="POST">
     @csrf
        
-  <img style="width:100%;height:100%" src="img/logob.png" >
+  <img style="width:100%;height:100%" src="images/logo.png" >
 <span><h3 style="color:crimson;text-align:center"></h3></span>
 <span><h3 style="color:green;text-align:center"></h3></span>
   <h2 class="tex-black mb-4">Sign in</h2>
